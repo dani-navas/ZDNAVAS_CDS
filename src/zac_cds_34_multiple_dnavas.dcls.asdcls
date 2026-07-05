@@ -1,0 +1,5 @@
+@EndUserText.label: 'Multiple Access Control Literal'
+@MappingRole: true
+define role ZAC_CDS_34_MULTIPLE_DNAVAS {
+    grant  select on ZI_CDS_34_DNAVAS  where  CountryCode= 'US';             
+}

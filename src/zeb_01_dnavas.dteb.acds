@@ -1,0 +1,5 @@
+define view entity buffer on ZI_CDS_45_DNAVAS
+  layer core
+  type single;
+//  type full  cds que acceden a tablas con poco volumen de información
+// type generic number of key elements 1; por la cantidad menor a los elementos calves de la cds no puede ser ni = ni >

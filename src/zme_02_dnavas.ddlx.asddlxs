@@ -1,0 +1,12 @@
+@Metadata.layer: #LOCALIZATION
+annotate entity ZI_CDS_44_DNAVAS with 
+{
+
+  @UI.dataFieldDefault: [{importance: #HIGH }]
+  @UI.lineItem: [{ position:  30,
+                   type: #FOR_ACTION,
+                   dataAction: 'SendInvoiceToCustomer'  }]
+  @EndUserText.label: 'Customer ID'                 
+  CustomerId;
+
+}

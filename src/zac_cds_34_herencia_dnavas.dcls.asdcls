@@ -1,0 +1,14 @@
+@EndUserText.label: 'Herencia Access Control Literal'
+@MappingRole: true
+define role ZAC_CDS_34_HERENCIA_DNAVAS {
+    grant select on ZI_CDS_36_DNAVAS
+
+//1.Herencia de la CDS con todos los DEFINE ROLES que tiene asignadas  
+//                    where  inheriting conditions from entity  ZI_CDS_35_DNAVAS and
+//                           Status = 'P';
+
+//2.Herencia del DEFINE ROLE directamente que tiene aplicando solo a la CDS asignada   
+                        where inherit ZAC_CDS_34_DNAVAS
+                        for grant select on zi_cds_35_dnavas and
+                          Status = 'P';                       
+}

@@ -1,0 +1,11 @@
+@EndUserText.label: 'Access Control  Expresiones de Host'
+@MappingRole: true
+define role ZASP_CDS_43__DNAVAS {
+    grant
+        select
+            on
+                ZI_CDS_43_DNAVAS
+                    where
+                         ($parameters.pplant) =   aspect pfcg_auth(ZA_CARR_ID, ZAO_CARRID, ACTVT = '03');
+                        
+}

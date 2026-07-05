@@ -1,0 +1,25 @@
+@Metadata.layer: #CORE
+//Jerarquía de mayor a menor prioridad por si hay varias metadata extensión asociadas a esta mísma CDS
+// 1.CUSTOMER (Cliente Final)
+// 2.PARTNER (Socio de Negocio)
+// 3.INDUSTRY (Solución Industrial)
+// 4.LOCALIZATION (Regional/País)
+// 5.CORE (SAP Standard)
+annotate entity ZI_CDS_44_DNAVAS with
+  parameters
+    @EndUserText.label: 'Postal Code'
+    ppostalcode
+{
+  @UI.dataFieldDefault: [{importance: #MEDIUM }]
+  @UI.lineItem: [{ position:  10,
+                   type: #FOR_ACTION,
+                   dataAction: 'SendInvoiceToCustomer'  }]
+  CustomerId;
+
+  @UI.dataFieldDefault: [{importance: #MEDIUM }]
+  @UI.lineItem: [{ position:  20,
+                   type: #FOR_ACTION,
+                   dataAction: 'SendInvoiceToCustomer'  }]
+  FirstName;
+
+}

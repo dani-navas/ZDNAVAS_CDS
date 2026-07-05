@@ -1,0 +1,9 @@
+define accesspolicy ZASP_CDS_40__DNAVAS {
+    @EndUserText.label: 'Access Control  Aspecto Personalizado'
+    define aspect ZASP_CDS_40__DNAVAS as
+        select from ZI_CDS_40_DNAVAS with user element UserId
+            {
+                InvoiceId,
+                Plant
+            }
+}

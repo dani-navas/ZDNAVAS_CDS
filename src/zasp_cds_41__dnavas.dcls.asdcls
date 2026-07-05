@@ -1,0 +1,7 @@
+@EndUserText.label: 'Access Control  Aspecto Personalizado'
+@MappingRole: true
+define role ZASP_CDS_41__DNAVAS {
+    grant select on ZI_CDS_41_DNAVAS
+                    where (InvoiceId,Plant) = aspect ZASP_CDS_40__DNAVAS;
+                        
+}

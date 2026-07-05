@@ -1,0 +1,6 @@
+@EndUserText.label: 'Restrict Full'
+@MappingRole: true
+define role ZAC_CDS_39_RESTRICTFULL_DNAVAS {
+    grant select on ZI_CDS_39_DNAVAS where false;
+                        
+}

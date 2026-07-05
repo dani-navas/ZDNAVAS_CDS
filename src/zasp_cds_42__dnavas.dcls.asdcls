@@ -1,0 +1,6 @@
+@EndUserText.label: 'Access Control  Aspecto de Usuario'
+@MappingRole: true
+define role ZASP_CDS_42__DNAVAS {
+    grant select on ZI_CDS_42_DNAVAS
+                    where CreatedBy = aspect user ;                          
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'CDS Full Access'
+@MappingRole: true
+define role ZAC_CDS_37_FULLACCESS_DNAVAS {
+    grant select on ZI_CDS_37_DNAVAS; 
+                
+}

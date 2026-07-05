@@ -1,0 +1,7 @@
+@EndUserText.label: 'Aspecto PFCG'
+@MappingRole: true
+define role ZAC_CDS_37_DNAVAS {
+    grant  select on ZI_CDS_37_DNAVAS
+         where  ( CarrierId ) = aspect pfcg_auth(ZA_CARR_ID, ZAO_CARRID, ACTVT = '03');
+                        
+}
