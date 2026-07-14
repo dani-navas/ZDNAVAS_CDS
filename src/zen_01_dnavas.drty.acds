@@ -1,0 +1,11 @@
+@EndUserText.label: 'Enum 01'
+define type zen_01_dnavas : abap.char(1) enum
+{
+  inicial       = initial;
+  @EndUserText.label: 'Factura Contabilizada'
+  contabilizada = 'X';
+  @EndUserText.label: 'Factura Facturada'
+  facturada     = 'F';
+  @EndUserText.label: 'Factura Cancelada'
+  cancelada     = 'C';
+}

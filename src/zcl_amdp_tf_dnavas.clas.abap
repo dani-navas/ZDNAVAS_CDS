@@ -1,0 +1,19 @@
+CLASS zcl_amdp_tf_dnavas DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+  PUBLIC SECTION.
+    INTERFACES if_amdp_marker_hdb.
+
+*    CLASS-METHODS get_cust_bookings FOR TABLE FUNCTION zi_tf_01_dnavas.
+
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS zcl_amdp_tf_dnavas IMPLEMENTATION.
+
+
+ENDCLASS.

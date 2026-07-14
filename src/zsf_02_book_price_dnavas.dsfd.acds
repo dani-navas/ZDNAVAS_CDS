@@ -1,0 +1,5 @@
+define scalar function ZSF_02_BOOK_PRICE_DNAVAS
+  with parameters
+    pCountryCode: abap.char(  3 ),
+    pBookingPrice : abap.curr( 16, 2 )  with reference type #CUKY
+  returns abap.curr( 16, 2 )  with reference type of pBookingPrice;

@@ -50,21 +50,24 @@ CLASS zcl_inv_generated_dnavas IMPLEMENTATION.
                                                    created_by  = cl_abap_context_info=>get_user_technical_name( )
                                                    customer = 'Coca-Cola'
                                                    amount  = '1000.00'
-                                                   currency_key   = 'USD' )
+                                                   currency_key   = 'USD'
+                                                   status = zen_01_dnavas-contabilizada )
 
                                                  (  invoice_id = '2'
                                                       plant = '200'
                                                    created_by  = cl_abap_context_info=>get_user_technical_name( )
                                                    customer = 'Pepsi'
                                                    amount  = '3000.00'
-                                                   currency_key   = 'EUR' )
+                                                   currency_key   = 'EUR'
+                                                    status = zen_01_dnavas-contabilizada )
 
                                                 (  invoice_id = '3'
                                                  plant = '300'
                                                    created_by  = 'CB9980000003'
                                                    customer = 'Puleva'
                                                    amount  = '5000.00'
-                                                   currency_key   = 'EUR' )
+                                                   currency_key   = 'EUR'
+                                                     status = zen_01_dnavas-facturada  )
 
 
                                                  (  invoice_id = '4'
@@ -72,14 +75,16 @@ CLASS zcl_inv_generated_dnavas IMPLEMENTATION.
                                                    created_by  = 'CB9980000004'
                                                    customer = 'Pringles'
                                                    amount  = '2500.00'
-                                                   currency_key   = 'USD' )
+                                                   currency_key   = 'USD'
+                                                    status = zen_01_dnavas-inicial   )
 
                                                  (  invoice_id = '5'
                                                      plant = '500'
                                                    created_by  = 'CB9980000005'
                                                    customer = 'Lays'
                                                    amount  = '5000.00'
-                                                   currency_key   = 'USD' ) ) ) .
+                                                   currency_key   = 'USD'
+                                                    status = zen_01_dnavas-cancelada   ) ) ) .
   ENDMETHOD.
 
 ENDCLASS.

@@ -1,0 +1,14 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Reference/Implementation Amount Qty",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "scalarFunctionName": "ZSF_03_AMOUNT_QTY_DNAVAS",
+  "engine": "sqlEngine",
+  "sqlProperties": {
+    "amdpReference": "zcl_scalar_function_dnavas=>get_types",
+    "autoExposedInSqlServices": false
+  }
+}
